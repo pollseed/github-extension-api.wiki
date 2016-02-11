@@ -10,6 +10,7 @@ column name|detail
                                   :language| Programing language
                                   :stargazers_count| star count
                                   :forks_count|fork count
+:html_url|github repository URL
                                   :commit_created_at| repository create date
                                   :commit_updated_at|repository update date
                                   :owner_id|GitHub user ID
@@ -30,17 +31,18 @@ column name|detail
     {
         "id": null,
         "github_id": ​943149,
-        "name": null,
+        "name": "d3",
         "language": "javascript",
-        "stargazers_count": ​46084,
-        "forks_count": ​12328,
+        "stargazers_count": ​46308,
+        "forks_count": ​12401,
+        "html_url": "https://github.com/mbostock/d3",
         "commit_created_at": "2010-09-27T17:22:42.000Z",
-        "commit_updated_at": "2016-02-03T16:12:16.000Z",
+        "commit_updated_at": "2016-02-11T03:00:20.000Z",
         "owner_id": ​230541,
-        "owner_followers": ​11301,
+        "owner_followers": ​11348,
         "owner_following": ​13,
         "owner_created_at": "2010-03-25T22:02:56.000Z",
-        "owner_updated_at": "2016-01-12T10:00:27.000Z"
+        "owner_updated_at": "2016-02-06T04:52:06.000Z"
     }
 
 ]
@@ -50,25 +52,26 @@ column name|detail
 #### Route
 `/github/language/:language`
 #### Request Sample
-`/github/language/ruby?order_by=stargazers_count&limit=1`
+`http://localhost:9393/github/language/ruby?order_by=forks_count&limit=1`
 #### Response Sample
 ```.json
 [
 
     {
         "id": null,
-        "github_id": ​562972,
-        "name": null,
+        "github_id": ​8237199,
+        "name": "motion-xray",
         "language": "ruby",
-        "stargazers_count": ​500,
-        "forks_count": ​58,
-        "commit_created_at": "2010-03-15T08:14:24.000Z",
-        "commit_updated_at": "2016-01-24T04:52:52.000Z",
-        "owner_id": ​2991,
-        "owner_followers": ​61,
-        "owner_following": ​8,
-        "owner_created_at": "2008-03-13T15:42:47.000Z",
-        "owner_updated_at": "2015-10-30T15:27:34.000Z"
+        "stargazers_count": ​586,
+        "forks_count": ​12,
+        "html_url": "https://github.com/colinta/motion-xray",
+        "commit_created_at": "2013-02-16T15:07:15.000Z",
+        "commit_updated_at": "2016-01-29T21:57:34.000Z",
+        "owner_id": ​27570,
+        "owner_followers": ​177,
+        "owner_following": ​4,
+        "owner_created_at": "2008-10-04T17:51:46.000Z",
+        "owner_updated_at": "2016-01-28T14:38:48.000Z"
     }
 
 ]
@@ -78,24 +81,25 @@ column name|detail
 #### Route
 `/github/:id`
 #### Request Sample
-`/github/id/13584262`
+`http://localhost:9393/github/id/13584262`
 #### Response Sample
 ```.json
 {
 
     "id": null,
     "github_id": ​13584262,
-    "name": null,
+    "name": "webtorrent",
     "language": "javascript",
-    "stargazers_count": ​8944,
-    "forks_count": ​637,
+    "stargazers_count": ​9019,
+    "forks_count": ​644,
+    "html_url": "https://github.com/feross/webtorrent",
     "commit_created_at": "2013-10-15T08:16:40.000Z",
-    "commit_updated_at": "2016-02-03T15:04:00.000Z",
+    "commit_updated_at": "2016-02-11T02:26:21.000Z",
     "owner_id": ​121766,
-    "owner_followers": ​3549,
-    "owner_following": ​173,
+    "owner_followers": ​3578,
+    "owner_following": ​175,
     "owner_created_at": "2009-09-01T06:06:14.000Z",
-    "owner_updated_at": "2016-02-01T21:12:52.000Z"
+    "owner_updated_at": "2016-02-07T04:04:43.000Z"
 
 }
 ```
